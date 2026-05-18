@@ -4,10 +4,6 @@ export const metadata = {
   title: 'login',
   description: 'Users from old API',
 }
-
-
-
-
 export default function Login() {
   async function LOGIN(){
     "use server"
